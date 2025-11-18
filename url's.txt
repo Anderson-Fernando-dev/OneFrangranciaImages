@@ -1,5 +1,24 @@
-https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Acqua-Di-Gio.png
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Masculinos/Acqua-Di-Gio.png
 
-https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Bleu-de-Chanel-eau.png
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Masculinos/Bleu-de-Chanel-eau.png
 
-https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Dior-Sauvage.png
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Masculinos/Dior-Sauvage.png
+
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Masculinos/Paco_Rabanne_Invictus.png
+
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Masculinos/Versace_Eros_Eau_de_Toilette.png
+
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Masculinos/Y_Eau_de_Parfum_-_Yves_Saint_Laurent.png
+
+Femininos
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Femininos/Chanel_Coco_Mademoiselle.png
+
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Femininos/Good_Girl.png
+
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Femininos/J_adore_Eau_de_Parfum.png
+
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Femininos/La_Vie_Est_Belle.png
+
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Femininos/Miss_Dior.png
+
+https://raw.githubusercontent.com/Anderson-Fernando-dev/OneFrangranciaImages/refs/heads/main/Femininos/Si_Eau_de_Parfum.png
